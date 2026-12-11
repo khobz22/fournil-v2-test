@@ -1,3 +1,3 @@
-Fournil V2 alpha.1 — test public
+# Fournil V2.0-alpha.2 — public
 
-Publier ces fichiers à la racine du dépôt. Importer ensuite localement une sauvegarde V1.58 ou V2 récente via Administration. Ne jamais publier le JSON privé.
+Remplacer index.html et sw.js à la racine du dépôt existant, dans un même commit. Ne pas modifier le manifeste, les icônes ou les données IndexedDB. Exporter une sauvegarde JSON avant le test. Fermer tous les onglets et fenêtres Fournil alpha.1 puis relancer en ligne si nécessaire. Les versions suivantes disposent d’une notification de mise à jour. Utiliser un seul onglet à la fois. Ne jamais publier le référentiel privé.
