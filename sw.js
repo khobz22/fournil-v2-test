@@ -1,4 +1,4 @@
-const CACHE='fournil-v2-alpha25-public';
+const CACHE='fournil-v2-alpha26-public';
 const ASSETS=['./','./index.html','./manifest.json','./icons/khobz-v23-192.png','./icons/khobz-v23-512.png','./icons/khobz-v23-maskable-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(a=>new Request(a,{cache:'reload'}))))));
 self.addEventListener('message',e=>{if(e.data?.type==='SKIP_WAITING')e.waitUntil(self.skipWaiting())});
